@@ -77,8 +77,7 @@
 
 <img align="right" width="130" src="https://github.com/itzpritam7x.png" alt="Pritam Singh GitHub avatar"/>
 
-<img src="<img width="900" height="280" alt="image" src="https://github.com/user-attachments/assets/b2997cfa-5423-4957-87aa-2ceeddc23417" />
-" alt="3D Ai Technology Animation" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
+
 
 I'm a Computer Science Engineering student passionate about technology, creative problem-solving, and building things that connect software with the real world.
 
